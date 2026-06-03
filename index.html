@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>履歴書 - Nguyen Hoang Thuan</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: "MS Mincho", "Yu Mincho", "Hiragino Mincho ProN", "游明朝", serif;
+    font-size: 11px;
+    background: #f0f0f0;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 10mm auto;
+    background: white;
+    padding: 6mm 8mm;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  }
+
+  .doc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 2mm;
+  }
+
+  .doc-title {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 8px;
+  }
+
+  .doc-date { font-size: 10px; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+
+  td, th {
+    border: 1px solid #333;
+    padding: 1.5mm 2mm;
+    vertical-align: middle;
+    font-size: 10.5px;
+    overflow: hidden;
+  }
+
+  /* ===== INFO TABLE: 4 cols = 20mm | auto | 22mm | 28mm ===== */
+  .info-table col.c1 { width: 20mm; }
+  .info-table col.c2 { width: auto; }
+  .info-table col.c3 { width: 22mm; }
+  .info-table col.c4 { width: 28mm; }
+
+  .label {
+    font-size: 9.5px;
+    white-space: nowrap;
+  }
+
+  .furigana-row td { padding: 1mm 2mm; font-size: 9px; height: 7mm; }
+  .name-row td { height: 18mm; }
+  .name-value { font-size: 20px; font-weight: bold; letter-spacing: 2px; }
+  .gender-cell { text-align: center; font-size: 10px; }
+
+  .photo-cell {
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #333;
+    padding: 0;
+  }
+
+  .address-furigana td { font-size: 9px; height: 6mm; padding: 0.8mm 2mm; }
+  .address-value td { height: 16mm; vertical-align: middle; font-size: 10.5px; line-height: 1.8; }
+  .contact-row td { height: 8mm; font-size: 10px; }
+
+  /* ===== HISTORY TABLE: 3 cols = 14mm | 10mm | auto ===== */
+  .history-table col.cy { width: 14mm; }
+  .history-table col.cm { width: 10mm; }
+  .history-table col.cc { width: auto; }
+
+  .history-table th {
+    background: #fff;
+    text-align: center;
+    font-weight: normal;
+    font-size: 10px;
+    padding: 1.5mm;
+  }
+
+  .history-table td {
+    font-size: 10px;
+    padding: 1.5mm 2mm;
+    height: 7mm;
+  }
+
+  .col-year { text-align: center; }
+  .col-month { text-align: center; }
+
+  .section-header td {
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 6px;
+    font-weight: bold;
+    height: 8mm;
+  }
+
+  .indent { padding-left: 8mm !important; }
+
+  /* ===== PAGE 2 ===== */
+  .section-title-row td {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    height: 8mm;
+    text-align: center;
+  }
+
+  .tall-row td {
+    height: 55mm;
+    vertical-align: top;
+    padding: 2mm;
+    line-height: 1.8;
+    font-size: 10.5px;
+  }
+
+  .medium-row td {
+    height: 22mm;
+    vertical-align: top;
+    padding: 2mm;
+    line-height: 1.8;
+    font-size: 10.5px;
+  }
+
+  .qual-table col.cy { width: 14mm; }
+  .qual-table col.cm { width: 10mm; }
+  .qual-table col.cc { width: auto; }
+
+  .qual-table td { height: 7mm; font-size: 10px; }
+
+  .right-align { text-align: right; }
+  .center { text-align: center; }
+
+  @media print {
+    body { background: white; }
+    .page { margin: 0; box-shadow: none; padding: 6mm 8mm; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ========== PAGE 1 ========== -->
+<div class="page">
+
+  <div class="doc-header">
+    <div class="doc-title">履歴書</div>
+    <div class="doc-date">2026年06月03日現在</div>
+  </div>
+
+  <table class="info-table">
+    <colgroup>
+      <col class="c1">
+      <col class="c2">
+      <col class="c3">
+      <col class="c4">
+    </colgroup>
+    <!-- Furigana -->
+    <tr class="furigana-row">
+      <td class="label">ふりがな</td>
+      <td colspan="2">グエン　ホアン　トゥアン</td>
+      <td rowspan="2" class="photo-cell" style="height:36mm;">
+        <img src="https://i.ibb.co/1Y5SPK3T/z7896543650458-de252d35d0eb2f554a33fd3cb92ed250.jpg"
+             alt="photo" style="width:100%; height:100%; object-fit:cover; display:block;">
+      </td>
+    </tr>
+    <!-- Name -->
+    <tr class="name-row">
+      <td class="label">氏　名</td>
+      <td class="name-value">NGUYEN HOANG THUAN</td>
+      <td class="gender-cell">男</td>
+    </tr>
+    <!-- DOB -->
+    <tr>
+      <td class="label">生年月日</td>
+      <td colspan="3">1995年 8月 2日生（満 31 歳）</td>
+    </tr>
+    <!-- Address furigana -->
+    <tr class="address-furigana">
+      <td class="label">ふりがな</td>
+      <td colspan="3" style="font-size:9px;">ラ・スアン・オアイ、ロン・チュオン、クアン9、ホーチミン、ベトナム</td>
+    </tr>
+    <!-- Address -->
+    <tr class="address-value">
+      <td class="label">現住所</td>
+      <td colspan="3">LA XUAN OAI, LONG TRUONG, QUAN 9, HO CHI MINH, VIETNAM</td>
+    </tr>
+    <!-- Phone -->
+    <tr class="contact-row">
+      <td class="label">（電話）</td>
+      <td>(+84) 909-911-220</td>
+      <td class="label" style="text-align:center;">（携帯電話）</td>
+      <td>(+84) 909-911-220</td>
+    </tr>
+    <!-- Email -->
+    <tr class="contact-row">
+      <td class="label">（E-mail）</td>
+      <td colspan="3">hoangthuanitm@gmail.com</td>
+    </tr>
+  </table>
+
+  <!-- HISTORY TABLE -->
+  <table class="history-table" style="margin-top:-1px;">
+    <colgroup>
+      <col class="cy">
+      <col class="cm">
+      <col class="cc">
+    </colgroup>
+    <tr>
+      <th class="col-year">年</th>
+      <th class="col-month">月</th>
+      <th>学歴・職歴</th>
+    </tr>
+
+    <tr class="section-header">
+      <td></td><td></td><td>学歴</td>
+    </tr>
+    <tr>
+      <td class="col-year">2010</td>
+      <td class="col-month">8</td>
+      <td>ホーチミン市立高校　入学</td>
+    </tr>
+    <tr>
+      <td class="col-year">2013</td>
+      <td class="col-month">8</td>
+      <td>ホーチミン市立高校　卒業</td>
+    </tr>
+    <tr>
+      <td class="col-year">2013</td>
+      <td class="col-month">9</td>
+      <td>トンドゥックタン大学　入学</td>
+    </tr>
+    <tr>
+      <td class="col-year">2016</td>
+      <td class="col-month">9</td>
+      <td>トンドゥックタン大学　中途退学（一身上の都合により）</td>
+    </tr>
+    <tr><td></td><td></td><td></td></tr>
+
+    <tr class="section-header">
+      <td></td><td></td><td>職歴</td>
+    </tr>
+    <tr>
+      <td class="col-year">2017</td>
+      <td class="col-month">9</td>
+      <td>ファーストスタディ日本語学校　入社</td>
+    </tr>
+    <tr>
+      <td></td><td></td>
+      <td class="indent">日本語教師として勤務（N5〜N4レベル対応）</td>
+    </tr>
+    <tr>
+      <td></td><td></td>
+      <td class="indent">日本語授業の企画・実施、一般学習者への教育</td>
+    </tr>
+    <tr>
+      <td class="col-year">2018</td>
+      <td class="col-month">7</td>
+      <td>ファーストスタディ日本語学校　退社</td>
+    </tr>
+    <tr><td></td><td></td><td></td></tr>
+    <tr>
+      <td class="col-year">2019</td>
+      <td class="col-month">1</td>
+      <td>ホーチミン市ITM株式会社　入社</td>
+    </tr>
+    <tr>
+      <td></td><td></td>
+      <td class="indent">日本語教師として勤務（N5〜N4レベル対応）</td>
+    </tr>
+    <tr>
+      <td></td><td></td>
+      <td class="indent">一般学習者・実習生への教育を担当</td>
+    </tr>
+    <tr>
+      <td class="col-year">2019</td>
+      <td class="col-month"></td>
+      <td class="indent">優秀教師賞を受賞</td>
+    </tr>
+    <tr>
+      <td class="col-year">2023</td>
+      <td class="col-month"></td>
+      <td class="indent">主任教師に就任</td>
+    </tr>
+     <tr>
+      <td class="col-year">2025</td>
+      <td class="col-month">11</td>
+      <td>ホーチミン市ITM株式会社　（会社名が変わった）</td>
+    </tr>
+    <tr>
+      <td class="col-year">2025</td>
+      <td class="col-month">11</td>
+      <td>ITMグループ株式会社</td>
+    </tr>
+    <tr>
+      <td></td><td></td>
+      <td class="indent">引き続き主任教師として勤務</td>
+    </tr>
+    <tr>
+      <td class="col-year">2026</td>
+      <td class="col-month">2</td>
+      <td>ITMグループ株式会社　退社</td>
+    </tr>
+    <tr>
+      <td></td><td></td>
+      <td class="right-align">以上</td>
+    </tr>
+  </table>
+
+</div>
+
+<!-- ========== PAGE 2 ========== -->
+<div class="page">
+
+  <table class="qual-table">
+    <colgroup>
+      <col class="cy">
+      <col class="cm">
+      <col class="cc">
+    </colgroup>
+    <tr>
+      <th class="col-year">年</th>
+      <th class="col-month">月</th>
+      <th>免許・資格</th>
+    </tr>
+    <tr class="section-title-row">
+      <td></td><td></td><td>免許・資格</td>
+    </tr>
+    <tr>
+      <td class="col-year center">2017</td>
+      <td class="col-month center">8</td>
+      <td>日本語能力試験　N2合格</td>
+    </tr>
+    <tr>
+      <td class="col-year center">2020</td>
+      <td class="col-month center">2</td>
+      <td>教育研修修了証　取得</td>
+    </tr>
+    <tr>
+      <td class="col-year center">2024</td>
+      <td class="col-month center">8</td>
+      <td>日本語能力試験　N1合格</td>
+    </tr>
+    <tr><td></td><td></td><td></td></tr>
+    <tr>
+      <td></td><td></td>
+      <td class="right-align">以上</td>
+    </tr>
+  </table>
+
+  <table style="margin-top:-1px;">
+    <tr class="section-title-row"><td>自己PR・長所・スキル</td></tr>
+    <tr class="tall-row">
+      <td>
+        <strong>【語学力】</strong><br>
+        日本語：JLPT N1取得・ビジネスレベル。通訳・翻訳・教育指導が可能。英語：基礎レベル（読解可能）。<br><br>
+        <strong>【ITスキル】</strong><br>
+        基本的なオフィスソフト全般。Power Query・Looker Studioを使用したダッシュボード形式のレポート作成可能。
+        AppSheetを活用した教育センター・人事管理・勤怠管理アプリの作成経験あり。AIを活用したウェブサイト構築も可能。<br><br>
+        <strong>【自己PR】</strong><br>
+        日本語教育・通訳分野で7年半培ってきた専門性をテクニカルサポート業務に貢献する形で発揮してまいりたいと考えております。
+        7年半にわたる日本人との協働を通じて、日本のビジネス文化への深い理解も培ってまいりました。
+        いかなる状況においても誠実に、粘り強く職務に取り組む姿勢を大切にしております。
+      </td>
+    </tr>
+  </table>
+
+  <table style="margin-top:-1px;">
+    <tr class="section-title-row"><td>短所・改善点</td></tr>
+    <tr class="medium-row">
+      <td>
+        一つの業務に集中するあまり、他の業務への配慮が不足してしまう傾向がありました。
+        しかし、その点を自覚してからは、業務の優先順位を明確にした上で計画を立て、
+        バランスよく取り組むよう改善しております。
+      </td>
+    </tr>
+  </table>
+
+  <table style="margin-top:-1px;">
+    <tr class="section-title-row"><td>趣味・特技</td></tr>
+    <tr>
+      <td style="height:16mm; vertical-align:top; padding:2mm; font-size:10.5px; line-height:1.8;">
+        現在急速に進むDX化の潮流を背景に、AI技術の実務への活用方法について積極的に学んでおります。
+        7年半にわたりさまざまな日本人の方々と協働する中で、日本のビジネス文化や日本人の考え方・価値観に深く触れ、
+        それが自身の大きな成長につながりました。
+      </td>
+    </tr>
+  </table>
+
+  <table style="margin-top:-1px;">
+    <tr class="section-title-row">
+      <td>本人希望記入欄（特に給料・職種・勤務時間・勤務地・その他についての希望などがあれば記入）</td>
+    </tr>
+    <tr>
+      <td style="height:10mm; vertical-align:top; padding:2mm; font-size:10.5px; line-height:1.8;">
+        勤務時間：8時間勤務希望　／　給料：応相談
+      </td>
+    </tr>
+  </table>
+
+</div>
+
+</body>
+</html>
